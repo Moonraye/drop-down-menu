@@ -1,0 +1,7 @@
+@import "tailwindcss";
+.active{
+    @apply block;
+}
+.chosen{
+    @apply text-red-700 underline;
+}
